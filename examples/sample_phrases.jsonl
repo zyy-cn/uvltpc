@@ -1,0 +1,5 @@
+{"node_id": "p0001", "encode_text": "black and white striped animal body", "component_type": "texture_material", "visual_granularity": "part_texture", "weight": 1.0, "parent_classes": ["zebra"]}
+{"node_id": "p0002", "encode_text": "soft white fabric surface", "component_type": "texture_material", "visual_granularity": "region_texture", "weight": 1.0, "parent_classes": ["bed", "couch"]}
+{"node_id": "p0003", "encode_text": "water ripple surface", "component_type": "texture_material", "visual_granularity": "region_texture", "weight": 1.0, "parent_classes": ["water"]}
+{"node_id": "p0004", "encode_text": "round black vehicle wheel", "component_type": "part", "visual_granularity": "object_part", "weight": 1.0, "parent_classes": ["car", "bus", "truck", "bicycle"]}
+{"node_id": "p0005", "encode_text": "urban glass storefront", "component_type": "context_surface", "visual_granularity": "scene_region", "weight": 1.0, "parent_classes": ["building", "wall"]}

@@ -1,0 +1,5 @@
+{text}
+A local image patch showing {text}.
+A close-up visual region of {text}.
+A DINO visual mode corresponding to {text}.
+The visible texture, material, part, or region is {text}.

@@ -1,0 +1,22 @@
+# Example config for the three text-field experiments.
+paths:
+  visual_npz: /path/to/visual_modes_k4096.npz
+  phrase_jsonl: /path/to/cocostuff_20k_visual_component_phrases.jsonl
+  model_dir: /weights/Meta-Llama-3-8B-Instruct
+  out_root: runs/coco_k4096_llama3
+text:
+  text_field: encode_text
+  layers: "16,24,-1"
+  pooling: mean
+  max_length: 96
+  batch_size: 16
+  dtype: bf16
+audit:
+  sample_size: 4096
+  knn_k: 20
+latent:
+  method: both
+  group_fields: component_type,visual_granularity
+  per_anchor: 2.0
+  pca_dim: 16
+  noise_scale: 0.35
